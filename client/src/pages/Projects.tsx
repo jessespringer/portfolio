@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, ExternalLink, Zap, Music, Blocks, Bot, Headphones, Network, ShieldCheck, TrendingUp, Fuel, Globe, GraduationCap } from "lucide-react";
+import { ArrowRight, ExternalLink, Zap, Music, Blocks, Bot, Headphones, Network, ShieldCheck, TrendingUp, Fuel, Globe, GraduationCap, LayoutDashboard } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import ProfessionalHeader from "@/components/ProfessionalHeader";
@@ -41,6 +41,22 @@ type Unlock = {
 // A "gif" clip (e.g. a full-page scroll-through, ≤ ~5 MB) shows its poster instead under reduced motion.
 const unlocks: Unlock[] = [
   {
+    title: "JesseOS: My Personal Operating System",
+    icon: LayoutDashboard,
+    date: "November 28, 2026",
+    built: "A Claude Code-built Next.js dashboard I rebuilt this week, where my AI agent team reports in. Home opens on an Action Center of everything waiting on me (decide, review, fix, watch) and an Agent team panel with each routine's schedule, last run and status. Alongside it: a Daily Digest, an Idea Vault and an AI Usage page.",
+    why: "One place to see what my agents did and what needs a decision from me. That's how I find and test ideas fast.",
+    clip: {
+      provider: "local",
+      mp4: "/assets/unlocks/jesseos.mp4",
+      webm: "/assets/unlocks/jesseos.webm",
+      poster: "/assets/unlocks/jesseos-poster.jpg",
+      alt: "JesseOS Home in its dark navy design: the Action Center of things to decide, review, fix and watch, then a scroll down to the Agent team panel with each routine's schedule, last run, status and last 7 days"
+    },
+    links: [{ href: "https://aicryptodashboard.vercel.app", label: "Live site" }],
+    tags: ["Claude Code", "Next.js", "AI agents"]
+  },
+  {
     title: "Drop Page, Drop Playbook & Drop Dashboard",
     icon: TrendingUp,
     date: "September 17, 2026",
@@ -55,7 +71,7 @@ const unlocks: Unlock[] = [
     },
     links: [{ href: "https://ekho-music-prototype.netlify.app/", label: "Live prototype" }],
     tags: ["Claude Code", "Rapid prototyping", "Product analytics"],
-    extra: <DropPlaybook testId="drop-playbook-unlock-0" />
+    extra: <DropPlaybook testId="drop-playbook-unlock-1" />
   },
   {
     title: "SAF Pathway Cost Explorer",
