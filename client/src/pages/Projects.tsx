@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { ArrowRight, ExternalLink, Zap, Music, Blocks, Bot, Headphones, Network, ShieldCheck, TrendingUp, Fuel, Globe, GraduationCap, LayoutDashboard } from "lucide-react";
+import { ArrowRight, ExternalLink, Zap, Music, Blocks, Bot, Headphones, Network, ShieldCheck, TrendingUp, Fuel, Globe, GraduationCap, LayoutDashboard, Flame } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import ProfessionalHeader from "@/components/ProfessionalHeader";
@@ -41,6 +41,22 @@ type Unlock = {
 // A "gif" clip (e.g. a full-page scroll-through, ≤ ~5 MB) shows its poster instead under reduced motion.
 const unlocks: Unlock[] = [
   {
+    title: "The Energy: Find Where Atlanta Is Busy Tonight",
+    icon: Flame,
+    date: "December 6, 2026",
+    built: "A working web app for Atlanta nightlife. It maps about 3,600 venues from open map data and Georgia on-premises alcohol licenses across 17 neighborhoods, and each venue shows a weekly crowd forecast, labeled \"Prototype estimate\", that updates as people report how busy it is.",
+    why: "It's a working first version of my long-standing hot-spot idea: help last-minute planners find where the energy is tonight. Check-ins are crowd-sourced and privacy-safe: a check-in saves the venue and a 15-minute time window, never your coordinates.",
+    clip: {
+      provider: "local",
+      mp4: "/assets/unlocks/the-energy.mp4",
+      webm: "/assets/unlocks/the-energy.webm",
+      poster: "/assets/unlocks/the-energy-poster.jpg",
+      alt: "The Energy's dark Atlanta map: neighborhood bubbles, a tap on Midtown that zooms in to its venue markers, then a venue sheet for Park Tavern with its Prototype estimate crowd forecast and the How's the crowd? tiles"
+    },
+    links: [{ href: "https://the-energy.vercel.app", label: "Live site" }],
+    tags: ["Rapid prototyping", "Maps", "Crowd-sourced data"]
+  },
+  {
     title: "JesseOS: My Personal Operating System",
     icon: LayoutDashboard,
     date: "November 28, 2026",
@@ -71,7 +87,7 @@ const unlocks: Unlock[] = [
     },
     links: [{ href: "https://ekho-music-prototype.netlify.app/", label: "Live prototype" }],
     tags: ["Claude Code", "Rapid prototyping", "Product analytics"],
-    extra: <DropPlaybook testId="drop-playbook-unlock-1" />
+    extra: <DropPlaybook testId="drop-playbook-unlock-2" />
   },
   {
     title: "SAF Pathway Cost Explorer",
